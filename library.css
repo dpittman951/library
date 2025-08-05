@@ -1,0 +1,32 @@
+html{
+    background-color: bisque;
+}
+#Library{
+    font-size: larger;
+    display:flex;
+    justify-content: center;
+}
+#books, #newBook{
+    display: flex;
+    justify-content: center;
+}
+
+#newBookForm{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button[type="submit"]{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+table, tr, th,td{
+    border: 1px solid black;
+}
+
+tr, th,td{
+    padding: 8px;
+}
+
